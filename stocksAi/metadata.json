@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Stock Profit Tracker",
+  "description": "A sophisticated realized profit/loss tracker with AI-powered screenshot recognition for brokerage statements.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
